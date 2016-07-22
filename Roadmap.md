@@ -1,6 +1,6 @@
 To Do: 
 
--[ ] SOmthing to do here
--[ ] jadif;
+- [ ] SOmthing to do here
+- [ ] jadif;
 
 
